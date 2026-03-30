@@ -1,4 +1,4 @@
-package ru.netology.model;
+package ru.netology.springmvc.model;
 
 public class Post {
   private long id;

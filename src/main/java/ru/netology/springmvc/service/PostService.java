@@ -1,10 +1,11 @@
-package ru.netology.service;
+package ru.netology.springmvc.service;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
-import ru.netology.exception.NotFoundException;
-import ru.netology.model.Post;
-import ru.netology.repository.PostRepository;
+import ru.netology.springmvc.exception.NotFoundException;
+import ru.netology.springmvc.model.Post;
+import ru.netology.springmvc.repository.PostRepository;
+
 
 import java.util.List;
 
