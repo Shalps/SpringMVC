@@ -3,7 +3,6 @@ package ru.netology.springmvc.controller;
 import com.google.gson.Gson;
 import jakarta.servlet.http.HttpServletResponse;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.*;
 import ru.netology.springmvc.model.Post;
 import ru.netology.springmvc.service.PostService;
@@ -50,7 +49,7 @@ public class PostController {
   }
 
     @DeleteMapping("/{id}")
-  public void removeById(long id, HttpServletResponse response) {
+  public void removeById(@PathVariable long id, HttpServletResponse response) {
      service.removeById(id);
 
     // TODO: deserialize request & serialize response
